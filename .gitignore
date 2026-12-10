@@ -1,0 +1,22 @@
+# 运行产物
+data/
+*.log
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+
+# 临时预览
+ui_preview*.html
+ui*.png
+
+deploy/*.tar.gz
+deploy/*.log
